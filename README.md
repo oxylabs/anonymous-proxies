@@ -8,11 +8,33 @@
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 
- - 100M+ Proxy pool
- - 188 available countries
+ - 175M+ proxy pool
+ - 195 available countries
  - Dedicated IPs available
 
-  # Top anonymous proxy types
+- [What are anonymous proxies?](#what-are-anonymous-proxies)
+- [Top anonymous proxy types](#top-anonymous-proxy-types)
+- [Level 1: Elite proxies](#level-1-elite-proxies)
+- [Level 2: Anonymous proxies](#level-2-anonymous-proxies)
+- [Level 3: Transparent proxies](#level-3-transparent-proxies)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Learn more](#learn-more)
+- [Contacts](#contacts)
+
+## What are anonymous proxies?
+
+An anonymous proxy is a proxy server that hides the IP address of the client behind it, so the site
+you reach sees the proxy rather than you. How much it hides depends on the headers it forwards —
+which is what the three levels below are about.
+
+**Elite** proxies strip the identifying headers entirely, so the destination sees neither your
+address nor the fact that a proxy is involved. **Anonymous** proxies hide your address but reveal
+that a proxy is in use. **Transparent** proxies pass your address through and hide nothing. For data
+collection or any task where looking like an ordinary visitor matters, elite is the level you want.
+
+## Top anonymous proxy types
 
 [**Residential Proxies**](https://oxylabs.io/products/residential-proxy-pool?utm_source=github&utm_medium=referral&utm_content=anonymous-proxies&groupid=877)
 
@@ -52,7 +74,7 @@
 
 ## Level 1: Elite proxies
 
-[Elite proxy servers](https://https//oxylabs.io/products/elite-proxies) offer the most privacy. In addition to hiding the IP address, they’ll also conceal the fact that the user is employing a proxy. Elite proxies omit identifying headers when sending requests to the destination server. To keep the user entirely anonymous, the following headers might be removed:
+[Elite proxy servers](https://oxylabs.io/products/elite-proxies?utm_source=github&utm_medium=referral&utm_content=anonymous-proxies&groupid=877) offer the most privacy. In addition to hiding the IP address, they’ll also conceal the fact that the user is employing a proxy. Elite proxies omit identifying headers when sending requests to the destination server. To keep the user entirely anonymous, the following headers might be removed:
 
 ```
 Identifying HTTP headers example:
@@ -114,6 +136,63 @@ The majority of publicly accessible proxies are unreliable or, even worse, conta
 ![scale up with oxylabs](https://github.com/oxylabs/anonymous-proxies/assets/103110131/e84d5bb4-67b1-451a-a686-51ddc4b99bd5)
 
 
+
+## Practical use cases
+
+| Use case | Anonymity level that fits |
+| --- | --- |
+| Public data collection at scale | Elite — the target sees neither your address nor a proxy header |
+| Ad verification | Elite, from the market whose ads you are checking |
+| Price and availability monitoring | Elite, with city-level targeting where results vary locally |
+| Brand and content protection | Elite, so checks are not recognised as coming from you |
+| Internal caching or filtering | Transparent, where hiding the client is not the point |
+| General privacy while browsing | Anonymous or elite, depending on whether a visible proxy matters |
+
+## Why choose Oxylabs?
+
+- **One of the largest proxy pools on the market:** 175M+ residential IPs across 195 countries, with country, city, state, ZIP, ASN and coordinate-level targeting.
+- **Stability you can plan around:** an average 99.9% uptime, with 24/7 system maintenance by in-house engineers.
+- **Protocols you already use:** HTTP, HTTPS and SOCKS5, authenticated with a username and password or by whitelisting your IP.
+- **Ethically sourced:** the residential pool is built from informed, consenting participants, and Oxylabs is a founding member of the Ethical Web Data Collection Initiative.
+- **Transparent pricing:** see [pricing](https://oxylabs.io/pricing?utm_source=github&utm_medium=referral&utm_content=anonymous-proxies&groupid=877) for the current per-GB and per-IP rates.
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### What makes a proxy "elite" rather than "anonymous"?
+
+An elite proxy omits the headers that reveal a proxy is in use, so the destination has no indication
+of one. An anonymous proxy hides your IP but still identifies itself as a proxy.
+
+### Are transparent proxies ever useful?
+
+Yes, but not for anonymity. They are used for caching, filtering and monitoring inside a network,
+where the client's real address is meant to be visible.
+
+### Which Oxylabs products give elite-level anonymity?
+
+The proxy products listed above — Residential, Mobile, SOCKS5 and Dedicated Datacenter — all present
+as ordinary traffic to the destination.
+
+### Can a website still tell I am using a proxy?
+
+An IP alone rarely gives it away, but behaviour can: request rate, headers and browser fingerprint
+all matter. That is why rotation and fingerprinting are handled at the product level rather than
+left to the caller.
+
+### Are free anonymous proxies safe?
+
+Usually not. They are shared, unaccountable and may log or alter your traffic — the risks section
+below goes into detail.
+
+## Learn more
+
+- [Pricing](https://oxylabs.io/pricing?utm_source=github&utm_medium=referral&utm_content=anonymous-proxies&groupid=877)
+- [Proxy documentation](https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=anonymous-proxies&groupid=877)
+- [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=anonymous-proxies&groupid=877)
+- [Proxy locations](https://oxylabs.io/location-proxy?utm_source=github&utm_medium=referral&utm_content=anonymous-proxies&groupid=877)
 
 ## Contacts
 
